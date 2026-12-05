@@ -18,7 +18,31 @@ export interface Project {
 }
 
 export const projects: Project[] = [
-  // 11 Drive-In Alley Featured Live Websites (all verified HTTP 200)
+  // 12 Drive-In Alley Featured Live Websites (all verified HTTP 200)
+  {
+    id: 'slidepress-pdf',
+    title: 'SlidePress PDF — Browser-Side PPTX Print Studio',
+    shortTitle: 'SlidePress PDF',
+    description:
+      '100% browser-side PowerPoint (.pptx) to PDF print studio with a live slide proof sheet, range filtering, handout grids, speaker notes, native charts, and multi-deck batch export.',
+    longDescription:
+      'Runs locally inside browser memory using React 19, TypeScript, pptxviewjs, Chart.js, jszip, and pdf-lib on Cloudflare Workers Static Assets. Preloads metric slide fonts (Carlito, Caladea, Arimo, Tinos), renders 480px proof thumbnails with 1440px lightbox inspection, and exports exact-slide or A4/US Letter 1-, 2-, and 4-up handouts up to 2560px lossless PNG or batch ZIP bundles.',
+    technologies: ['React 19', 'TypeScript', 'pptxviewjs', 'Chart.js', 'pdf-lib', 'Cloudflare Workers'],
+    githubUrl: 'https://github.com/risterz/slidepress-pdf',
+    liveUrl: 'https://slidepress-pdf.harisharraz02.workers.dev',
+    category: 'Productivity Tool',
+    status: 'completed',
+    featured: true,
+    driveInFeatured: true,
+    period: 'Dec 2026',
+    image: '/images/projects/slidepress-pdf-studio.png',
+    images: [
+      '/images/projects/slidepress-pdf-studio.png',
+      '/images/projects/slidepress-pdf-dark.png',
+      '/images/projects/slidepress-pdf-lightbox.png',
+    ],
+    accentColor: '#D94826',
+  },
   {
     id: 'vela-atelier',
     title: 'VELA — Donut V Architectural Showcase',
